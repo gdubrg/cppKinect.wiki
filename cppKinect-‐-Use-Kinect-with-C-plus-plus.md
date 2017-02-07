@@ -1,11 +1,11 @@
-# cppKinect2
-A very **user-friendly** way to use Kinect One with **C++**
+# cppKinect
+A very **user-friendly** way to use Kinect (first version) with **C++**
 
 ***
 
 **Prerequisites:**
 - OpenCV
-- Microsoft Kinect SDK (v2.0)
+- Microsoft Kinect SDK (v1.8)
 
 ***
 
